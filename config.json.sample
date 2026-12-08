@@ -1,0 +1,99 @@
+{
+  "rpc_https": "https://api.mainnet-beta.solana.com",
+  "jup_api": "https://api.jup.ag/swap/v2",
+  "primary_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "primary_mint_symbol": "USDC",
+  "secondary_mints": ["So11111111111111111111111111111111111111112"],
+  "secondary_mint_symbols": ["SOL"],
+  "secondary_weights": [],
+  "token_strategies": {},
+  "token_exchanges": {},
+  "token_mints": {},
+  "price_update_seconds": 60,
+  "max_slippage": 50,
+  "strategy": "default",
+  "data_exchange": "okx",
+  "candles_path": "data/candles.db",
+
+  "risk": {
+    "max_live_capital": 500,
+    "max_trade_size": 100,
+    "max_drawdown_pct": 15,
+    "dust_threshold_usd": 1
+  },
+
+  "rpc": {
+    "max_cu_per_second": 30,
+    "daily_cu_budget": 600000,
+    "method_cu": {},
+    "holdings_refresh_seconds": 600,
+    "balance_refresh_seconds": 900,
+    "sol_reserve_ttl_seconds": 3600
+  },
+
+  "costs": {
+    "default_cost_bps": 50,
+    "safety_multiplier": 1.25,
+    "probe_sizes_usd": [25, 100, 250],
+    "max_sample_age_days": 14
+  },
+
+  "funding": {
+    "max_age_hours": 24
+  },
+
+  "backfill": {
+    "default_timeframes": ["1h"],
+    "default_days": 730,
+    "page_limit": 100
+  },
+
+  "gates": {
+    "holdout_days": 60,
+    "folds": 4,
+    "min_positive_folds": 3,
+    "min_trades": 30,
+    "min_deflated_sharpe": 0.95,
+    "holdout_min_trades": 8,
+    "max_gap_fraction": 0.02,
+    "min_reference_coverage": 0.8
+  },
+
+  "promotion": {
+    "require_approval": false,
+    "max_paper_candidates": 10,
+    "min_paper_days": 14,
+    "min_paper_coverage": 0.9,
+    "min_paper_trades": 2,
+    "replay_tolerance_points": 1.0,
+    "replay_tolerance_relative": 0.25,
+    "max_paper_days": 60,
+    "demote_drawdown_pct": 10,
+    "demote_window_days": 60,
+    "demote_min_trades": 10,
+    "max_cost_divergence_bps": 50,
+    "divergence_fills": 5
+  },
+
+  "whale_tracking_enabled": false,
+  "whale_wallets": {},
+  "whale_poll_interval_minutes": 5,
+
+  "confluence_enabled": false,
+
+  "market_regime_enabled": false,
+  "market_regime_pair": "SOL/USDC",
+
+  "sentiment_enabled": false,
+  "sentiment_pause_hours": 4,
+  "sentiment_threshold": -0.5,
+  "sentiment_crash_threshold": -0.7,
+  "sentiment": {
+    "subreddits": ["solana", "CryptoCurrency"],
+    "record": true,
+    "request_interval_seconds": 65,
+    "keywords": {"SOL": ["SOL", "Solana"]},
+    "fear_greed_url": "https://api.alternative.me/fng/?limit=0&format=json",
+    "fear_greed_refresh_hours": 4
+  }
+}

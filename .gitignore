@@ -1,0 +1,29 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+
+# SolTrade files
+config.json
+.env
+.env.*
+!.env.example
+data/
+logs/
+
+# Project files
+*.psd
+# Runtime strategies (JSON) live here; only the folder is tracked
+strategies/*
+!strategies/.gitkeep
